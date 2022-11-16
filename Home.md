@@ -1,4 +1,4 @@
-# Home
+
 欢迎来到配方追加百科！
 
 Welcome to the Formula_addition wiki!
